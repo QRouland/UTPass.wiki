@@ -1,6 +1,3 @@
-Targeted Features 
-++++++++++++++
-
 Targeted to be feature-equivalent to pass [ZX2C4’s pass command line application](https://www.passwordstore.org/)
 
 ``pass init``
