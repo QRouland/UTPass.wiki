@@ -11,7 +11,7 @@ For more options/details see the [clickable documentation](http://clickable.bhdo
 Custom clickable command
 ---------------
 
--   clickable style : reformat the code (Required [astyle](https://astyle.sourceforge.net/) & [qmlfmt](https://github.com/jesperhh/qmlfmt) to be installed)
+-   clickable style : reformat the code (Required [astyle](https://astyle.sourceforge.net/) & [qmlformat](https://doc.qt.io/qt-6//qtqml-tooling-qmlformat.html) to be installed)
 
 Test
 ---------------
