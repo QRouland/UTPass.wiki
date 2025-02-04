@@ -1,10 +1,11 @@
 Building
 ---------------
-
+To build and launch the app on connected Ubuntu Touch Focal device :
 - Install [clickable](https://github.com/bhdouglass/clickable).
--   Clone this repo : git clone https://github.com/qrouland/UTPass
--   Move to app directory: cd UTPass
--   Build & Run the app : clickable chain
+- Clone this repo with it submodules : ```$ git clone --recurse-submodules https://github.com/qrouland/UTPass```
+- Move to app directory: ```$ cd UTPass```
+- Build libs : ```clickable build --arch arm64```
+- Build & Run the app : ```clickable chain```
 
 For more options/details see the [clickable documentation](http://clickable.bhdouglass.com/en/latest/index.html)
 
